@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "使用本資料集時請依下列資訊引用，並同時引用 DRCD。"
+title: "DRCD 檢索穩健性測試集 v1.0（DRCD Robust Queries, DRCD-RQ-v1）"
+type: dataset
+version: "1.0"
+date-released: "2026-11-30"
+authors:
+  - name: "TSAA-T300"
+license: "CC-BY-SA-4.0"
+abstract: "以 DRCD 測試集（1,000 段、3,493 題）為基礎，加上 900 題寫法改寫題（簡體、國字數字、全形數字、民國年）、126 題別名題與 40 題查無題，評估繁體中文 RAG 系統的檢索穩健性與是否亂編。"
+keywords:
+  - RAG
+  - retrieval
+  - robustness
+  - Traditional Chinese
+  - DRCD
+references:
+  - type: article
+    title: "DRCD: a Chinese Machine Reading Comprehension Dataset"
+    authors:
+      - family-names: Shao
+        given-names: Chih Chieh
+      - family-names: Liu
+        given-names: Trois
+      - family-names: Lai
+        given-names: Yuting
+      - family-names: Tseng
+        given-names: Yiying
+      - family-names: Tsai
+        given-names: Sam
+    year: 2018
+    identifiers:
+      - type: other
+        value: "arXiv:1806.00920"
