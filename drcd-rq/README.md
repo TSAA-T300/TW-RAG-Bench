@@ -22,7 +22,7 @@ questions/
   alias.jsonl        別名題 126 題：把題目中的專有名詞換成台灣常用的簡稱或俗稱（NBA → 美國職籃）
   unanswerable.jsonl 查無題 40 題：語料中沒有答案
 resources/
-  alias_synonyms.json  別名題用到的 106 組同義詞（測「設定同義詞後」的效果用）
+  alias_synonyms.json  別名題用到的 101 組同義詞（測「設定同義詞後」的效果用）
 evaluation/          判分方式與 AI 評審提示詞
 tools/               make_variants.py（重新產生寫法改寫題）、verify.py（資料一致性檢查）、alias_gen.py（別名題的產生紀錄）
 ```
