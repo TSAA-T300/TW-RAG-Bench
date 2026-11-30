@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "使用本 repo 的資料集時請依下列資訊引用；使用 drcd-rq 時請一併引用 DRCD，使用 twse-revenue 時請註明資料來源為臺灣證券交易所、證券櫃檯買賣中心。"
+message: "使用本 repo 的資料集時請依下列資訊引用；使用 mirqa 時請註明文件來源為金融監督管理委員會主管法規查詢系統，使用 drcd-rq 時請一併引用 DRCD，使用 twse-revenue 時請註明資料來源為臺灣證券交易所、證券櫃檯買賣中心。"
 title: "TW-RAG-Bench：繁體中文 RAG 評測資料集"
 type: dataset
 version: "1.0"
 date-released: "2026-11-30"
 authors:
   - name: "TSAA-T300"
-abstract: "繁體中文知識庫問答（RAG）系統的公開評測資料集。drcd-rq：以 DRCD 為基礎的檢索穩健性測試（寫法改寫、別名、查無題）；twse-revenue：上市櫃營收試算表問答 40 題，標準答案以程式計算。"
+abstract: "繁體中文知識庫問答（RAG）系統的公開評測資料集。mirqa：金管會保險法規 485 份原檔（含歷史版本、舊版 Office、ODF、掃描 PDF）與 48 題；drcd-rq：以 DRCD 為基礎的檢索穩健性測試（寫法改寫、別名、查無題）；twse-revenue：上市櫃營收試算表問答 40 題，標準答案以程式計算。"
 keywords:
   - RAG
   - benchmark

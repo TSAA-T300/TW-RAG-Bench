@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "使用本測試集時請依下列資訊引用；文件部分另須註明「資料來源：金融監督管理委員會主管法規查詢系統」。"
+title: "保險法規雜亂文件問答測試集 v1.0（Messy Insurance Regulation QA Benchmark, MIRQA-v1）"
+type: dataset
+version: "1.0"
+date-released: "2026-11-30"
+authors:
+  - name: "TSAA-T300"
+license: "CC-BY-4.0"
+abstract: "485 份取自金管會主管法規查詢系統保險類的公開文件（含歷次版本、Word 97、Excel 97、掃描 PDF）與 48 題附標準答案、判分要點及逐字引文的問答題，用於評估企業知識庫問答系統。"
+keywords:
+  - RAG
+  - benchmark
+  - Traditional Chinese
+  - insurance regulation

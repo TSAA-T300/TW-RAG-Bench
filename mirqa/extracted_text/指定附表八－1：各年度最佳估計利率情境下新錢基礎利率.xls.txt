@@ -1,0 +1,187 @@
+指定附表八：最佳估計利率情境下新錢基礎利率與新錢報酬率	
+
+		指定附表八-1：各年度最佳估計利率情境下新錢基礎利率	
+
+		新台幣新錢基礎利率	
+
+		1 month	
+		2 month	
+		3 month	
+		4 month	
+		5 month	
+		6 month	
+		1 year	
+		2 year	
+		3 year	
+		4 year	
+		5 year	
+		6 year	
+		7 year	
+		8 year	
+		9 year	
+		10 year	
+		11 year	
+		12 year	
+		13 year	
+		14 year	
+		15 year	
+		16 year	
+		17 year	
+		18 year	
+		19 year	
+		20 year	
+
+		Year0	
+
+		Year1	
+
+		Year2	
+
+		Year3	
+
+		Year4	
+
+		Year5	
+
+		Year6	
+
+		Year7	
+
+		Year8	
+
+		Year9	
+
+		Year10	
+
+		Year11	
+
+		Year12	
+
+		Year13	
+
+		Year14	
+
+		Year15	
+
+		Year16	
+
+		Year17	
+
+		Year18	
+
+		Year19	
+
+		Year20	
+
+		Year21	
+
+		Year22	
+
+		Year23	
+
+		Year24	
+
+		Year25	
+
+		Year26	
+
+		Year27	
+
+		Year28	
+
+		Year29	
+
+		Year30	
+
+		外幣-1新錢基礎利率	
+
+		1 month	
+		2 month	
+		3 month	
+		4 month	
+		5 month	
+		6 month	
+		1 year	
+		2 year	
+		3 year	
+		4 year	
+		5 year	
+		6 year	
+		7 year	
+		8 year	
+		9 year	
+		10 year	
+		11 year	
+		12 year	
+		13 year	
+		14 year	
+		15 year	
+		16 year	
+		17 year	
+		18 year	
+		19 year	
+		20 year	
+
+		Year0	
+
+		Year1	
+
+		Year2	
+
+		Year3	
+
+		Year4	
+
+		Year5	
+
+		Year6	
+
+		Year7	
+
+		Year8	
+
+		Year9	
+
+		Year10	
+
+		Year11	
+
+		Year12	
+
+		Year13	
+
+		Year14	
+
+		Year15	
+
+		Year16	
+
+		Year17	
+
+		Year18	
+
+		Year19	
+
+		Year20	
+
+		Year21	
+
+		Year22	
+
+		Year23	
+
+		Year24	
+
+		Year25	
+
+		Year26	
+
+		Year27	
+
+		Year28	
+
+		Year29	
+
+		Year30	
+
+		註：如外幣超過1種以上，請簽證精算人員自行於本表之下續增。

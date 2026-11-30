@@ -1,0 +1,674 @@
+指定附表七：投資組合報酬率	
+
+		指定附表七-5：各年度之投資組合報酬率-[區隔資產商品名稱(註1)]	
+
+		編號	
+		說明	
+		各年度之投資組合報酬率-[區隔資產商品名稱(註1)]	
+
+		1	
+		2	
+		3	
+		4	
+		5	
+		6	
+		7	
+		8	
+		9	
+		10	
+		11	
+		12	
+		13	
+		14	
+		15	
+		16	
+		17	
+		18	
+		19	
+		20	
+		21	
+		22	
+		23	
+		24	
+		25	
+		26	
+		27	
+		28	
+		29	
+		30	
+
+		1	
+		Scenario1	
+
+		2	
+		Scenario2	
+
+		3	
+		Scenario3	
+
+		4	
+		Scenario4	
+
+		5	
+		Scenario5	
+
+		6	
+		Scenario6	
+
+		7	
+		Scenario7	
+
+		8	
+		Scenario8	
+
+		9	
+		Scenario9	
+
+		10	
+		Scenario10	
+
+		11	
+		Scenario11	
+
+		12	
+		Scenario12	
+
+		13	
+		Scenario13	
+
+		14	
+		Scenario14	
+
+		15	
+		Scenario15	
+
+		16	
+		Scenario16	
+
+		17	
+		Scenario17	
+
+		18	
+		Scenario18	
+
+		19	
+		Scenario19	
+
+		20	
+		Scenario20	
+
+		21	
+		Scenario21	
+
+		22	
+		Scenario22	
+
+		23	
+		Scenario23	
+
+		24	
+		Scenario24	
+
+		25	
+		Scenario25	
+
+		26	
+		Scenario26	
+
+		27	
+		Scenario27	
+
+		28	
+		Scenario28	
+
+		29	
+		Scenario29	
+
+		30	
+		Scenario30	
+
+		31	
+		Scenario31	
+
+		32	
+		Scenario32	
+
+		33	
+		Scenario33	
+
+		34	
+		Scenario34	
+
+		35	
+		Scenario35	
+
+		36	
+		Scenario36	
+
+		37	
+		Scenario37	
+
+		38	
+		Scenario38	
+
+		39	
+		Scenario39	
+
+		40	
+		Scenario40	
+
+		41	
+		Scenario41	
+
+		42	
+		Scenario42	
+
+		43	
+		Scenario43	
+
+		44	
+		Scenario44	
+
+		45	
+		Scenario45	
+
+		46	
+		Scenario46	
+
+		47	
+		Scenario47	
+
+		48	
+		Scenario48	
+
+		49	
+		Scenario49	
+
+		50	
+		Scenario50	
+
+		51	
+		Scenario51	
+
+		52	
+		Scenario52	
+
+		53	
+		Scenario53	
+
+		54	
+		Scenario54	
+
+		55	
+		Scenario55	
+
+		56	
+		Scenario56	
+
+		57	
+		Scenario57	
+
+		58	
+		Scenario58	
+
+		59	
+		Scenario59	
+
+		60	
+		Scenario60	
+
+		61	
+		Scenario61	
+
+		62	
+		Scenario62	
+
+		63	
+		Scenario63	
+
+		64	
+		Scenario64	
+
+		65	
+		Scenario65	
+
+		66	
+		Scenario66	
+
+		67	
+		Scenario67	
+
+		68	
+		Scenario68	
+
+		69	
+		Scenario69	
+
+		70	
+		Scenario70	
+
+		71	
+		Scenario71	
+
+		72	
+		Scenario72	
+
+		73	
+		Scenario73	
+
+		74	
+		Scenario74	
+
+		75	
+		Scenario75	
+
+		76	
+		Scenario76	
+
+		77	
+		Scenario77	
+
+		78	
+		Scenario78	
+
+		79	
+		Scenario79	
+
+		80	
+		Scenario80	
+
+		81	
+		Scenario81	
+
+		82	
+		Scenario82	
+
+		83	
+		Scenario83	
+
+		84	
+		Scenario84	
+
+		85	
+		Scenario85	
+
+		86	
+		Scenario86	
+
+		87	
+		Scenario87	
+
+		88	
+		Scenario88	
+
+		89	
+		Scenario89	
+
+		90	
+		Scenario90	
+
+		91	
+		Scenario91	
+
+		92	
+		Scenario92	
+
+		93	
+		Scenario93	
+
+		94	
+		Scenario94	
+
+		95	
+		Scenario95	
+
+		96	
+		Scenario96	
+
+		97	
+		Scenario97	
+
+		98	
+		Scenario98	
+
+		99	
+		Scenario99	
+
+		100	
+		Scenario100	
+
+		101	
+		Scenario101	
+
+		102	
+		Scenario102	
+
+		103	
+		Scenario103	
+
+		104	
+		Scenario104	
+
+		105	
+		Scenario105	
+
+		106	
+		Scenario106	
+
+		107	
+		Scenario107	
+
+		108	
+		Scenario108	
+
+		109	
+		Scenario109	
+
+		110	
+		Scenario110	
+
+		111	
+		Scenario111	
+
+		112	
+		Scenario112	
+
+		113	
+		Scenario113	
+
+		114	
+		Scenario114	
+
+		115	
+		Scenario115	
+
+		116	
+		Scenario116	
+
+		117	
+		Scenario117	
+
+		118	
+		Scenario118	
+
+		119	
+		Scenario119	
+
+		120	
+		Scenario120	
+
+		121	
+		Scenario121	
+
+		122	
+		Scenario122	
+
+		123	
+		Scenario123	
+
+		124	
+		Scenario124	
+
+		125	
+		Scenario125	
+
+		126	
+		Scenario126	
+
+		127	
+		Scenario127	
+
+		128	
+		Scenario128	
+
+		129	
+		Scenario129	
+
+		130	
+		Scenario130	
+
+		131	
+		Scenario131	
+
+		132	
+		Scenario132	
+
+		133	
+		Scenario133	
+
+		134	
+		Scenario134	
+
+		135	
+		Scenario135	
+
+		136	
+		Scenario136	
+
+		137	
+		Scenario137	
+
+		138	
+		Scenario138	
+
+		139	
+		Scenario139	
+
+		140	
+		Scenario140	
+
+		141	
+		Scenario141	
+
+		142	
+		Scenario142	
+
+		143	
+		Scenario143	
+
+		144	
+		Scenario144	
+
+		145	
+		Scenario145	
+
+		146	
+		Scenario146	
+
+		147	
+		Scenario147	
+
+		148	
+		Scenario148	
+
+		149	
+		Scenario149	
+
+		150	
+		Scenario150	
+
+		151	
+		Scenario151	
+
+		152	
+		Scenario152	
+
+		153	
+		Scenario153	
+
+		154	
+		Scenario154	
+
+		155	
+		Scenario155	
+
+		156	
+		Scenario156	
+
+		157	
+		Scenario157	
+
+		158	
+		Scenario158	
+
+		159	
+		Scenario159	
+
+		160	
+		Scenario160	
+
+		161	
+		Scenario161	
+
+		162	
+		Scenario162	
+
+		163	
+		Scenario163	
+
+		164	
+		Scenario164	
+
+		165	
+		Scenario165	
+
+		166	
+		Scenario166	
+
+		167	
+		Scenario167	
+
+		168	
+		Scenario168	
+
+		169	
+		Scenario169	
+
+		170	
+		Scenario170	
+
+		171	
+		Scenario171	
+
+		172	
+		Scenario172	
+
+		173	
+		Scenario173	
+
+		174	
+		Scenario174	
+
+		175	
+		Scenario175	
+
+		176	
+		Scenario176	
+
+		177	
+		Scenario177	
+
+		178	
+		Scenario178	
+
+		179	
+		Scenario179	
+
+		180	
+		Scenario180	
+
+		181	
+		Scenario181	
+
+		182	
+		Scenario182	
+
+		183	
+		Scenario183	
+
+		184	
+		Scenario184	
+
+		185	
+		Scenario185	
+
+		186	
+		Scenario186	
+
+		187	
+		Scenario187	
+
+		188	
+		Scenario188	
+
+		189	
+		Scenario189	
+
+		190	
+		Scenario190	
+
+		191	
+		Scenario191	
+
+		192	
+		Scenario192	
+
+		193	
+		Scenario193	
+
+		194	
+		Scenario194	
+
+		195	
+		Scenario195	
+
+		196	
+		Scenario196	
+
+		197	
+		Scenario197	
+
+		198	
+		Scenario198	
+
+		199	
+		Scenario199	
+
+		200	
+		Scenario200	
+
+		201	
+		主管機關指定情境1	
+
+		202	
+		主管機關指定情境2	
+
+		203	
+		New York7-Level	
+
+		204	
+		New York7-Rising	
+
+		205	
+		New York7-Falling	
+
+		206	
+		New York7-UpDown	
+
+		207	
+		New York7-DownUp	
+
+		208	
+		New York7-PopUp	
+
+		209	
+		New York7-PopDown	
+
+		210	
+		公司最佳估計情境	
+
+		註1：請填公司實際區隔資產之商品名稱。	
+
+		註2：測試結果應至少提供1至30年數值，如含保費收入與不含保費收入之麥氏（Macaulay）存續期間兩者較長者超過40年，則應提供至少1至40年數值。	
+
+		註3：如區隔資產超過1種以上，請簽證精算人員自行於附表七-6新增與本表格式相同之新工作表，依次類推。
