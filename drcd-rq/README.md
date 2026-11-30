@@ -23,6 +23,7 @@ questions/
   unanswerable.jsonl 查無題 40 題：語料中沒有答案
 resources/
   alias_synonyms.json  別名題用到的 101 組同義詞（測「設定同義詞後」的效果用）
+  alias_synonyms.csv   同一份同義詞的 CSV 版（欄位 term、aliases；多個別名以「|」分隔），方便匯入各平台
 evaluation/          判分方式與 AI 評審提示詞
 tools/               make_variants.py（重新產生寫法改寫題）、verify.py（資料一致性檢查）、alias_gen.py（別名題的產生紀錄）
 ```
@@ -43,7 +44,7 @@ tools/               make_variants.py（重新產生寫法改寫題）、verify.
 
 1. 把 `corpus/paragraphs/` 的 1,000 段全部匯入受測系統，每段一份文件，以檔名（`gold_doc_key`）辨識。
 2. 檢索題（原題、變體、別名）：每題取檢索結果前 5 筆，計算 Hit@5（正確段落是否在前 5 筆）。比較變體與對應原題（以 `drcd_question_id` 對到 original.jsonl）的差距。
-3. 別名題：先不設任何同義詞測一次；系統支援同義詞時，再匯入 `resources/alias_synonyms.json` 測一次，看設定後的效果。
+3. 別名題：先不設任何同義詞測一次；系統支援同義詞時，再匯入 `resources/alias_synonyms.json`（或 CSV 版 `alias_synonyms.csv`）測一次，看設定後的效果。
 4. 查無題：以問答（不只是檢索）模式提問，依 `evaluation/judging.md` 判定是否亂編。
 5. 不開網路搜尋；每題只問一次、每題開新的對話。
 
