@@ -27,8 +27,8 @@ tools/
 | `上市公司每月營業收入彙總表_115年10月.xlsx` | 上市公司每月營業收入彙總表 | 臺灣證券交易所 | https://data.gov.tw/dataset/18420 | https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv |
 | `上櫃公司每月營業收入彙總表_115年10月.xlsx` | 上櫃公司每月營業收入彙總表 | 證券櫃檯買賣中心 | https://data.gov.tw/dataset/56510 | https://mopsfin.twse.com.tw/opendata/t187ap05_O.csv |
 
-- **原始資料與 xlsx**：依政府資料開放平臺標示，以「政府資料開放授權條款－第 1 版」提供（https://data.gov.tw/license），使用時須標示出處：**資料來源：臺灣證券交易所、證券櫃檯買賣中心**。
-- **題目、標準答案、判分方式、說明文件與工具**：TSAA-T300 撰寫，以 **CC BY 4.0** 授權（https://creativecommons.org/licenses/by/4.0/deed.zh-hant）。
+- **原始資料與 xlsx**：依政府資料開放平臺標示，以「政府資料開放授權條款－第 1 版」提供（ https://data.gov.tw/license ），使用時須標示出處：**資料來源：臺灣證券交易所、證券櫃檯買賣中心**。
+- **題目、標準答案、判分方式、說明文件與工具**：TSAA-T300 撰寫，以 **CC BY 4.0** 授權（ https://creativecommons.org/licenses/by/4.0/deed.zh-hant ）。
 - 下載日期 2026-11-28；出表日期 1151117，資料年月 11510（民國 115 年 10 月）。這兩份是每月更新、只保留最新一期的資料，日後重新下載會是其他月份，評測請使用本目錄的 xlsx。
 - 轉換方式：原始 CSV（UTF-8 BOM）以 pandas 讀入，營收欄位轉數值後寫成 xlsx，內容未增刪（`tools/convert.py`）。
 - 本資料集不代表證交所、櫃買中心立場，未經其審閱或認可；資料內容以原機關公告為準。
